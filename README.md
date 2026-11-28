@@ -1,1 +1,1 @@
-# YUNet-AIgnite-Buildathon
+# Solo
