@@ -1,0 +1,33 @@
+Running pre-submission self-check on: /home/younus/decode-the-storm-Commit_Crew/submission/DD-2026-10BEAE7F.py
+[PASS] AST security & import check passed.
+[PASS] SkyFleetController loaded in sandbox successfully.
+
+Checking scenario: pub_01_valley_ops.json
+[PASS] Timing OK (init_cpu: 15.37 ms, total_cpu: 3224.47 ms, avg_wall: 13.458 ms, max_wall: 61.544 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:5 R:4 H:1 ($990/$1000, draft)
+       Score: 673.64 (1000 base + early bonus) (val=289.7, sla=152.5, eff=91.9, safe=125.0, early=+14.5)
+       Ops: deliv=99/145, recon=0/0, crashes=0, nfz=0, invalid=0
+
+Checking scenario: pub_02_gale_corridor.json
+[PASS] Timing OK (init_cpu: 17.07 ms, total_cpu: 3423.21 ms, avg_wall: 14.263 ms, max_wall: 39.230 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:4 R:5 H:1 ($1020/$1050, draft)
+       Score: 653.03 (1000 base + early bonus) (val=274.0, sla=146.4, eff=91.6, safe=125.0, early=+16.1)
+       Ops: deliv=105/155, recon=1/1, crashes=0, nfz=0, invalid=0
+
+Checking scenario: pub_03_cold_chain_surge.json
+[PASS] Timing OK (init_cpu: 15.29 ms, total_cpu: 3866.85 ms, avg_wall: 16.112 ms, max_wall: 50.006 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:5 R:4 H:1 ($990/$1000, draft)
+       Score: 679.18 (1000 base + early bonus) (val=290.9, sla=153.8, eff=94.0, safe=125.0, early=+15.4)
+       Ops: deliv=112/160, recon=1/1, crashes=0, nfz=0, invalid=0
+
+Checking scenario: pub_04_frontier_relay.json
+[PASS] Timing OK (init_cpu: 16.63 ms, total_cpu: 5402.42 ms, avg_wall: 22.522 ms, max_wall: 48.447 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:5 R:5 H:1 ($1100/$1100, draft)
+       Score: 587.69 (1000 base + early bonus) (val=234.8, sla=119.3, eff=98.3, safe=125.0, early=+10.2)
+       Ops: deliv=73/145, recon=1/1, crashes=0, nfz=0, invalid=0
+
+[RESULT] All pre-submission checks PASSED.

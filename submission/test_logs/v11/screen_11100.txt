@@ -1,0 +1,25 @@
+v9            561.8 diff  +0.0 ± 0.0 up/down/same 0/0/28 drop 0 | min 340 w20 421.4 | comp 217/113/96/125/11 | deliv 91.8 ontime 80.5 | cr 0 nfz 0 inv 0 fb 0 cpu 16.1
+warm          567.9 diff  +6.1 ± 2.9 up/down/same 18/9/1 drop -20 | min 346 w20 426.9 | comp 220/115/97/125/11 | deliv 92.9 ontime 81.3 | cr 0 nfz 0 inv 0 fb 0 cpu 17.9
+             1_tight:+15  2_heavy:+7  3_pads:+28  4_blackout:+3  5_spoke:+11  6_recon:+2  7_hazard:+4  A_tight+heavy:+6  B_heavy+long+pads:+5  C_pads+blackout:-16  D_spoke+perish:-5  E_recon+:+4  F_hazard+pads:+15  G_all:+5
+rep1          558.6 diff  -3.2 ± 2.4 up/down/same 11/15/2 drop -30 | min 324 w20 420.4 | comp 215/112/96/125/11 | deliv 91.6 ontime 79.9 | cr 0 nfz 0 inv 0 fb 0 cpu 16.5
+             1_tight:-1  2_heavy:+2  3_pads:+14  4_blackout:-4  5_spoke:-5  6_recon:-11  7_hazard:-11  A_tight+heavy:+7  B_heavy+long+pads:-1  C_pads+blackout:-21  D_spoke+perish:+2  E_recon+:-16  F_hazard+pads:+6  G_all:-8
+rep2          564.4 diff  +2.6 ± 3.2 up/down/same 16/10/2 drop -37 | min 328 w20 425.7 | comp 218/114/96/125/11 | deliv 91.9 ontime 80.2 | cr 0 nfz 0 inv 0 fb 0 cpu 17.1
+             1_tight:+4  2_heavy:+6  3_pads:+24  4_blackout:-1  5_spoke:-11  6_recon:-3  7_hazard:+7  A_tight+heavy:+7  B_heavy+long+pads:+1  C_pads+blackout:-18  D_spoke+perish:-2  E_recon+:+4  F_hazard+pads:+18  G_all:+0
+warmrep1      569.2 diff  +7.3 ± 2.5 up/down/same 19/8/1 drop -19 | min 340 w20 426.5 | comp 221/115/97/125/11 | deliv 93.9 ontime 81.8 | cr 0 nfz 0 inv 0 fb 0 cpu 17.7
+             1_tight:+15  2_heavy:+13  3_pads:+24  4_blackout:+9  5_spoke:-8  6_recon:+4  7_hazard:+11  A_tight+heavy:+11  B_heavy+long+pads:+5  C_pads+blackout:+4  D_spoke+perish:-0  E_recon+:+3  F_hazard+pads:+12  G_all:-0
+warmrep2      567.0 diff  +5.1 ± 2.9 up/down/same 18/8/2 drop -37 | min 340 w20 430.4 | comp 219/115/97/125/11 | deliv 93.2 ontime 82.0 | cr 0 nfz 0 inv 0 fb 0 cpu 19.0
+             1_tight:+21  2_heavy:+7  3_pads:+13  4_blackout:-4  5_spoke:-16  6_recon:+16  7_hazard:+14  A_tight+heavy:+20  B_heavy+long+pads:+1  C_pads+blackout:-10  D_spoke+perish:+11  E_recon+:-3  F_hazard+pads:+1  G_all:+1
+regret        564.4 diff  +2.6 ± 2.9 up/down/same 14/13/1 drop -25 | min 340 w20 420.8 | comp 219/114/96/125/11 | deliv 92.4 ontime 80.6 | cr 0 nfz 0 inv 0 fb 0 cpu 17.1
+             1_tight:+11  2_heavy:-13  3_pads:+18  4_blackout:-4  5_spoke:+7  6_recon:+3  7_hazard:+10  A_tight+heavy:+3  B_heavy+long+pads:+4  C_pads+blackout:-14  D_spoke+perish:+13  E_recon+:-11  F_hazard+pads:+10  G_all:+1
+hlight        562.5 diff  +0.6 ± 2.5 up/down/same 13/7/8 drop -48 | min 340 w20 422.4 | comp 217/113/96/125/11 | deliv 91.8 ontime 80.5 | cr 0 nfz 0 inv 0 fb 0 cpu 17.7
+             1_tight:+0  2_heavy:-0  3_pads:+14  4_blackout:+3  5_spoke:-3  6_recon:+4  7_hazard:+9  A_tight+heavy:+0  B_heavy+long+pads:+5  C_pads+blackout:-23  D_spoke+perish:-9  E_recon+:+3  F_hazard+pads:+6  G_all:+0
+stops5        561.8 diff  +0.0 ± 0.0 up/down/same 0/0/28 drop 0 | min 340 w20 421.4 | comp 217/113/96/125/11 | deliv 91.8 ontime 80.5 | cr 0 nfz 0 inv 0 fb 0 cpu 16.2
+             1_tight:+0  2_heavy:+0  3_pads:+0  4_blackout:+0  5_spoke:+0  6_recon:+0  7_hazard:+0  A_tight+heavy:+0  B_heavy+long+pads:+0  C_pads+blackout:+0  D_spoke+perish:+0  E_recon+:+0  F_hazard+pads:+0  G_all:+0
+res5          562.0 diff  +0.1 ± 2.7 up/down/same 12/15/1 drop -20 | min 320 w20 423.2 | comp 217/113/96/125/11 | deliv 91.9 ontime 80.4 | cr 0 nfz 0 inv 0 fb 0 cpu 17.2
+             1_tight:-3  2_heavy:+6  3_pads:+21  4_blackout:-7  5_spoke:+5  6_recon:-1  7_hazard:-3  A_tight+heavy:+2  B_heavy+long+pads:+12  C_pads+blackout:-13  D_spoke+perish:+5  E_recon+:-10  F_hazard+pads:-6  G_all:-5
+tau55         566.0 diff  +4.2 ± 2.4 up/down/same 18/7/3 drop -28 | min 340 w20 421.4 | comp 219/115/96/125/11 | deliv 92.5 ontime 81.4 | cr 0 nfz 0 inv 0 fb 0 cpu 16.0
+             1_tight:+16  2_heavy:-1  3_pads:+17  4_blackout:+7  5_spoke:-1  6_recon:+1  7_hazard:+6  A_tight+heavy:+7  B_heavy+long+pads:-5  C_pads+blackout:-9  D_spoke+perish:+5  E_recon+:+7  F_hazard+pads:+9  G_all:+0
+trips4        561.9 diff  +0.1 ± 0.4 up/down/same 2/2/24 drop -6 | min 340 w20 421.4 | comp 217/113/96/125/11 | deliv 91.5 ontime 80.7 | cr 0 nfz 0 inv 0 fb 0 cpu 16.5
+             1_tight:-1  2_heavy:-3  3_pads:+0  4_blackout:+4  5_spoke:+0  6_recon:+0  7_hazard:+1  A_tight+heavy:+0  B_heavy+long+pads:+0  C_pads+blackout:+0  D_spoke+perish:+0  E_recon+:+0  F_hazard+pads:+0  G_all:+0
+trips2        560.3 diff  -1.5 ± 2.2 up/down/same 8/12/8 drop -35 | min 340 w20 420.8 | comp 216/112/96/125/11 | deliv 91.5 ontime 80.0 | cr 0 nfz 0 inv 0 fb 0 cpu 13.2
+             1_tight:+1  2_heavy:-0  3_pads:+19  4_blackout:-3  5_spoke:-10  6_recon:+3  7_hazard:+0  A_tight+heavy:+2  B_heavy+long+pads:-1  C_pads+blackout:-17  D_spoke+perish:-6  E_recon+:-6  F_hazard+pads:-3  G_all:+0

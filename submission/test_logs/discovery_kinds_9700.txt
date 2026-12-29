@@ -1,0 +1,5 @@
+v8            528.4 diff  +0.0 ± 0.0 up/down/same 0/0/21 drop 0 | min 248 w20 337.7 | comp 201/104/89/125/10 | deliv 86.1 ontime 74.4 | cr 0 nfz 0 inv 0 fb 0 cpu 17.1
+any           541.7 diff +13.2 ± 2.9 up/down/same 17/4/0 drop -11 | min 283 w20 358.8 | comp 207/107/92/125/11 | deliv 89.0 ontime 77.6 | cr 0 nfz 0 inv 0 fb 0 cpu 18.8
+             1_tight:-5  2_heavy:+10  5_spoke:+5  7_hazard:+21  C_pads+blackout:+21  F_hazard+pads:+21  G_all:+19
+crit          542.8 diff +14.3 ± 3.1 up/down/same 18/3/0 drop -6 | min 259 w20 349.9 | comp 208/109/90/125/10 | deliv 87.7 ontime 77.0 | cr 0 nfz 0 inv 0 fb 0 cpu 17.5
+             1_tight:+4  2_heavy:+8  5_spoke:+9  7_hazard:+18  C_pads+blackout:+13  F_hazard+pads:+35  G_all:+13

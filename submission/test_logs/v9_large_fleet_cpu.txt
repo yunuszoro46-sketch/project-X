@@ -1,0 +1,10 @@
+9710 HRSRRSRRSRRSRR 14 orders 169 cpu 15.7 max tick 0.19 score 546.29 crash 0 nfz 0 inv 0 fb 0
+10058 HRSRRSRRSRRSRR 14 orders 203 cpu 9.1 max tick 0.08 score 496.49 crash 0 nfz 0 inv 0 fb 0
+9924 HRSRRSRRSRRSRR 14 orders 196 cpu 3.9 max tick 0.06 score 486.27 crash 0 nfz 0 inv 0 fb 0
+9811 HRSRSRRSRRSR 12 orders 231 cpu 9.3 max tick 0.1 score 376.54 crash 0 nfz 0 inv 0 fb 0
+10263 HRSRRSRRSRRSRR 14 orders 191 cpu 8.3 max tick 0.07 score 560.03 crash 0 nfz 0 inv 0 fb 0
+9810 HRSRSRRSRRSR 12 orders 189 cpu 9.0 max tick 0.09 score 606.36 crash 0 nfz 0 inv 0 fb 0
+9840 HRSRSRRSRRSR 12 orders 217 cpu 7.3 max tick 0.08 score 583.55 crash 0 nfz 0 inv 0 fb 0
+10252 HRSRRSRRSRRSRR 14 orders 189 cpu 6.3 max tick 0.1 score 439.06 crash 0 nfz 0 inv 0 fb 0
+10274 HRSRSRRSRRSR 12 orders 185 cpu 8.3 max tick 0.09 score 598.69 crash 0 nfz 0 inv 0 fb 0
+10117 HRSRSRRSRRSR 12 orders 175 cpu 4.3 max tick 0.05 score 466.7 crash 0 nfz 0 inv 0 fb 0

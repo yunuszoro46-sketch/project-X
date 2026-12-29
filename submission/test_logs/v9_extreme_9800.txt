@@ -1,0 +1,5 @@
+v8       mean 484.7 diff +0.0 ± 0.0 up/down/same 0/0/24 drop 0 min 245 w20 306.0 deliv 60.0 ontime 50.9 crash 0 nfz 0 inv 0 fallback 0 cpu 20.5 tick 0.19
+any      mean 491.7 diff +7.0 ± 3.7 up/down/same 14/9/1 drop -30 min 248 w20 306.1 deliv 60.8 ontime 51.8 crash 0 nfz 0 inv 0 fallback 0 cpu 23.7 tick 0.37
+crit     mean 490.7 diff +6.0 ± 3.3 up/down/same 13/11/0 drop -13 min 238 w20 306.8 deliv 60.4 ontime 51.8 crash 0 nfz 0 inv 0 fallback 0 cpu 21.6 tick 0.22
+always   mean 488.1 diff +3.4 ± 4.0 up/down/same 13/11/0 drop -44 min 240 w20 308.2 deliv 60.0 ontime 52.0 crash 0 nfz 0 inv 0 fallback 0 cpu 25.2 tick 0.29
+problems: []

@@ -1,0 +1,68 @@
+"""Decode the Storm deterministic simulation package."""
+
+from .engine import SimulationEngine
+from .helpers import (
+    CHARGE_RATE_PER_TICK,
+    DELIVERY_RADIUS,
+    DRONE_SPECS,
+    EARLY_BONUS_MAX,
+    EFFICIENCY_HALF_SAT,
+    HUB_DOCK_RADIUS,
+    NFZ_EXTRA_DRAIN,
+    NFZ_SPEED_MULT,
+    PERISHABLE_MIN_FRESHNESS,
+    STORM_WIND_COUPLING,
+    WIND_DRIFT_FACTOR,
+    WIND_FORECAST_HORIZON,
+    distance,
+    estimate_battery,
+    eta_ticks,
+    in_nfz,
+    in_storm,
+    intersects_nfz,
+    intersects_storm,
+    nearest_hub,
+    reachable_hubs,
+    segment_intersects_circle,
+)
+from .scoring import (
+    aggregate_round_scores,
+    compute_composite_final_score,
+    compute_scenario_score,
+)
+from .security import normalized_ast_fingerprint, validate_bot_source
+from .validator import MAP_SIZE, validate_fleet_draft, validate_tick_actions
+
+__all__ = [
+    "CHARGE_RATE_PER_TICK",
+    "DELIVERY_RADIUS",
+    "DRONE_SPECS",
+    "EARLY_BONUS_MAX",
+    "EFFICIENCY_HALF_SAT",
+    "HUB_DOCK_RADIUS",
+    "MAP_SIZE",
+    "NFZ_EXTRA_DRAIN",
+    "NFZ_SPEED_MULT",
+    "PERISHABLE_MIN_FRESHNESS",
+    "STORM_WIND_COUPLING",
+    "SimulationEngine",
+    "WIND_DRIFT_FACTOR",
+    "WIND_FORECAST_HORIZON",
+    "aggregate_round_scores",
+    "compute_composite_final_score",
+    "compute_scenario_score",
+    "distance",
+    "estimate_battery",
+    "eta_ticks",
+    "in_nfz",
+    "in_storm",
+    "intersects_nfz",
+    "intersects_storm",
+    "nearest_hub",
+    "normalized_ast_fingerprint",
+    "reachable_hubs",
+    "segment_intersects_circle",
+    "validate_bot_source",
+    "validate_fleet_draft",
+    "validate_tick_actions",
+]
